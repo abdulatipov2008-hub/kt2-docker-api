@@ -1,0 +1,10 @@
+API started on port 3000
+172.17.0.1 - - [06/Dec/2026 12:14:45] "GET /health HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:14:51] "GET /errors HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:14:56] "GET /appointments HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:20:16] "GET /health HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:20:21] "GET /errors HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:20:25] "GET /appointments HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:24:13] "GET /health HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:24:19] "GET /errors HTTP/1.1" 200 -
+172.17.0.1 - - [06/Dec/2026 12:24:28] "GET /appointments HTTP/1.1" 200 -
